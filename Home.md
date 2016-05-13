@@ -1,18 +1,10 @@
 # Welcome to the APP4-INFO-Mise-en-situation-UNO wiki!
 
-## API (unfinished)
+## API
 
 L'envoie et la réception de données se fait au format json.
 
-inscrire un utilisateur :
-
-adresse : API/inscription
-
-POST :
-
-[{"player" :[
-
-{"username" : "replace by the username entered", "password" : "replace by the password entered"}]
+réflexion en cours !
 
 
 ## Base de données v0.1

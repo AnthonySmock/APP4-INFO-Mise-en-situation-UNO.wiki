@@ -122,6 +122,10 @@ Corps:
 SUCCES:  
 Code: 200
 
+    {
+       "gid" : gid
+    }
+
 ECHEC:  
 Code: 500  
 Corps:  
@@ -139,6 +143,11 @@ Corps:
 REQUETE:  
 Corps:  
 
+    {
+       "pid" : pid,
+       "gid" : gid,
+       OPTIONAL "password" : "password"
+    }
 ***
 
 ### Récupérer l'état de la partie courante
@@ -148,6 +157,41 @@ Corps:
 REQUETE:  
 Corps:  
 
+    {
+       "pid" : pid,
+       "gid" : gid,
+    }
+
+SUCCES:
+Code: 200   
+Corps:  
+
+    {  
+       "isYourTurn" : true/false,  
+       "isFinish" : true/false,  
+       "isWinner" : true/false,  
+       "yourCards" : [  
+                      {  
+                         "color" : "cardColor",  
+                         "number" : "cardNumber"
+                      }
+                      {
+                         "color" : "cardColor",
+                         "number" : "cardNumber"
+                      }
+                      ...
+                     ]
+       "othersNumberOfCards" : [
+                          {  
+                            "username" : "usernameOfTheOtherPlayer",  
+                            "numberOfCards" : numberOfCards
+                          }
+                          {
+                            "username" : "usernameOfTheOtherPlayer",
+                            "numberOfCards" : numberOfCards
+                          }
+                          ...
+                         ]
 ***
 
 ### Effectuer une action dans la partie courante

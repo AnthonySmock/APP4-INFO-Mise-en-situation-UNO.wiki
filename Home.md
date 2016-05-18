@@ -171,7 +171,7 @@ Corps:
        "isFinish" : true/false,  
        "isWinner" : true/false,  
        "isBegun" : true/false,
-       "upperCard" : {
+       IF EXISTS "upperCard" : {
                         "color" : "color",
                         "number" : "number"
                      }

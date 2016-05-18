@@ -171,6 +171,10 @@ Corps:
        "isFinish" : true/false,  
        "isWinner" : true/false,  
        "isBegun" : true/false,
+       "upperCard" : {
+                        "color" : "color",
+                        "number" : "number"
+                     }
        "yourCards" : [  
                       {  
                          "color" : "cardColor",  

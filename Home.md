@@ -168,7 +168,7 @@ Corps:
 
     {  
        "isYourTurn" : true/false,  
-       "isFinish" : true/false,  
+       "isFinished" : true/false,  
        "isWinner" : true/false,  
        "isBegun" : true/false,
        IF EXISTS "upperCard" : {

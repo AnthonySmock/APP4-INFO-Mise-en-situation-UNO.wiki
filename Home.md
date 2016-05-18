@@ -123,7 +123,20 @@ SUCCES:
 Code: 200
 
     {
-       "gid" : gid
+       "gid" : gid,
+       "yourCards" : [  
+                      {  
+                         "cid" : cid,
+                         "color" : "cardColor",  
+                         "number" : "cardNumber"
+                      }
+                      {
+                         "cid" : cid,
+                         "color" : "cardColor",
+                         "number" : "cardNumber"
+                      }
+                      ...
+                     ]
     }
 
 ECHEC:  
@@ -175,7 +188,7 @@ Corps:
                         "color" : "color",
                         "number" : "number"
                      }
-       IF EXISTS "yourCards" : [  
+       "yourCards" : [  
                       {  
                          "cid" : cid,
                          "color" : "cardColor",  

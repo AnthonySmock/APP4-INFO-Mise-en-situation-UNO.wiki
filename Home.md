@@ -175,18 +175,20 @@ Corps:
                         "color" : "color",
                         "number" : "number"
                      }
-       "yourCards" : [  
+       IF EXISTS "yourCards" : [  
                       {  
+                         "cid" : cid,
                          "color" : "cardColor",  
                          "number" : "cardNumber"
                       }
                       {
+                         "cid" : cid,
                          "color" : "cardColor",
                          "number" : "cardNumber"
                       }
                       ...
                      ]
-       "othersNumberOfCards" : [
+       IF EXISTS "othersNumberOfCards" : [
                           {  
                             "username" : "usernameOfTheOtherPlayer",  
                             "numberOfCards" : numberOfCards
@@ -219,8 +221,7 @@ Corps:
     {
        "action" : "draw/play"(,)
        IF "action" EQUAL "play"   
-       "color" : "color",  
-       "number" : "number"
+       "cid" : cid
        ENDIF
     }
 
@@ -230,6 +231,7 @@ Corps:
 
     IF "action" WAS "draw"
     {
+       "cid" : cid,
        "color" : "color",  
        "number" : "number"
     }

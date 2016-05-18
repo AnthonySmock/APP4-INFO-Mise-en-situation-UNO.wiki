@@ -27,7 +27,7 @@ Corps :
      }
 
 ECHEC:  
-Code: 500  
+Code: 400  
 Corps:  
 
      {
@@ -57,7 +57,7 @@ Corps :
      }
 
 ECHEC:  
-Code: 500  
+Code: 400  
 Corps:  
 
      {
@@ -96,7 +96,7 @@ SUCCES:
 Code: 200
 
 ECHEC:  
-Code: 500  
+Code: 400  
 Corps:  
 
      {  
@@ -127,7 +127,7 @@ Code: 200
     }
 
 ECHEC:  
-Code: 500  
+Code: 400  
 Corps:  
 
      {  
@@ -196,7 +196,7 @@ Corps:
     }
 
 ECHEC:  
-Code: 500  
+Code: 400  
 Corps:  
 
     {
@@ -211,6 +211,33 @@ Corps:
 
 REQUETE:  
 Corps:  
+
+    {
+       "action" : "draw/play"(,)
+       IF "action" EQUAL "play"   
+       "color" : "color",  
+       "number" : "number"
+       ENDIF
+    }
+
+SUCCES:  
+Code: 200  
+Corps:  
+
+    IF "action" WAS "draw"
+    {
+       "color" : "color",  
+       "number" : "number"
+    }
+    ENDIF
+
+ECHEC:  
+Code: 400  
+Corps:  
+
+    {
+       "info" : "info"
+    }
 
 ## Base de données v0.1
 

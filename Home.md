@@ -170,6 +170,7 @@ Corps:
        "isYourTurn" : true/false,  
        "isFinish" : true/false,  
        "isWinner" : true/false,  
+       "isBegun" : true/false,
        "yourCards" : [  
                       {  
                          "color" : "cardColor",  
@@ -192,6 +193,16 @@ Corps:
                           }
                           ...
                          ]
+    }
+
+ECHEC:  
+Code: 500  
+Corps:  
+
+    {
+       "info" : "info"
+    }
+
 ***
 
 ### Effectuer une action dans la partie courante

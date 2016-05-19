@@ -66,6 +66,36 @@ Corps:
 
 ***
 
+### affichage du profil
+
+**POST /api/profil**  
+
+REQUETE:  
+Corps:  
+
+     {
+        "pid" : "idOfThePlayer"
+     }
+
+SUCCES:  
+Code: 200  
+Corps :  
+
+     {  
+        "gameWon" : numberOfGameWon,
+        "gamePlayed" : numberOfGamePlayed
+     }
+
+ECHEC:  
+Code: 400  
+Corps:  
+
+     {
+        "info" : "furtherInformation"
+     }  
+
+***
+
 ### Afficher la liste des parties disponibles
 
 **GET /api/game**  

@@ -232,6 +232,8 @@ REQUETE:
 Corps:  
 
     {
+       "pid" : pid,
+       "gid" : gid,
        "action" : "draw/play"(,)
        IF "action" EQUAL "play"   
        "cid" : cid
